@@ -35,3 +35,22 @@ git log --oneline
 ## 5. Reference
 
 IEEE Computer Society, Guide to the Software Engineering Body of Knowledge (SWEBOK), Version 4.0, 2024.
+
+## 6. Importance of Software Engineering Standards
+
+Software engineering standards help developers produce reliable, safe and maintainable software.
+
+They provide common guidelines for software development, testing and quality assurance.
+
+Organizations such as IEEE and ACM promote professional practices and ethical responsibilities.
+
+## 6. Importance of Software Engineering Standards
+
+Software engineering standards help developers produce
+reliable, safe and maintainable software.
+
+They provide common guidelines for software development,
+testing and quality assurance.
+
+Organizations such as IEEE and ACM promote professional
+practices and ethical responsibilities.
