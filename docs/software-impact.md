@@ -18,9 +18,7 @@ online meetings. However, phones, computers and data centres use
 electricity, and discarded devices become electronic waste.
 
 ## Safety
-Software failures can put lives at risk. For example, a flight control
-system called MCAS played a part in two Boeing 737 MAX crashes in 2018
-and 2019. Critical software needs careful design and testing.
+For example, a flight control system called MCAS played a part in two Boeing 737 MAX crashes, including Ethiopian Airlines Flight 302 in 2019.
 
 ## The engineer's responsibility
 Developers should test their software, protect user data, consider
@@ -34,3 +32,5 @@ people with limited access and report serious risks honestly.
 ## Sources
 - https://www.ethiotelecom.et/telebirr/faq/
 - https://www.acm.org/code-of-ethics
+- https://www.faa.gov/sites/faa.gov/files/2022-08/737_Technical_Advisory_Board_Final_Report.pdf
+- https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-e-waste-monitor-2024.aspx
