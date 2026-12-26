@@ -100,5 +100,15 @@ Software engineering has evolved from simple programming practices into a discip
 
 \- ACM and IEEE Computer Society. (2004). \*Software Engineering Code of Ethics and Professional Practice\*.
 
+## 7. Software Engineering Standards and Professional Societies
 
+Professional organizations such as the IEEE Computer Society and the Association for Computing Machinery (ACM) contribute to the development of software engineering as a profession.
+
+They support software engineers through professional standards, educational resources, research publications, and ethical guidelines.
+
+Important examples include:
+
+- **SWEBOK:** A guide to the generally accepted body of knowledge in software engineering.
+- **ISO/IEC/IEEE 12207:** An international standard describing software life cycle processes.
+- **Software Engineering Code of Ethics:** Guidelines that encourage software professionals to act responsibly and protect the public interest.
 
