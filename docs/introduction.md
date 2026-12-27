@@ -112,3 +112,5 @@ Important examples include:
 - **ISO/IEC/IEEE 12207:** An international standard describing software life cycle processes.
 - **Software Engineering Code of Ethics:** Guidelines that encourage software professionals to act responsibly and protect the public interest.
 
+SWEBOK (Software Engineering Body of Knowledge) provides a guide to the knowledge areas and practices of software engineering. ISO/IEC/IEEE 12207 defines processes for the software life cycle, helping organizations manage software development, operation, maintenance, and improvement.
+
