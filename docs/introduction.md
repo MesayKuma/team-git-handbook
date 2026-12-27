@@ -14,11 +14,11 @@ As software projects grew, developers faced problems such as high costs, delays,
 
 Software engineering has evolved through several important stages:
 
--Early programming:** Programs were written mainly in machine language and assembly language.
--Structured programming:** Developers began using organized procedures and clear program structures.
--Object-oriented programming:** Software was organized around objects and reusable components.
--Agile development:** Teams adopted iterative development, collaboration, and frequent feedback.
--Modern software engineering:** Cloud computing, artificial intelligence, automation, and DevOps have changed how software is developed and maintained.
+-Early programming: Programs were written mainly in machine language and assembly language.
+-Structured programming: Developers began using organized procedures and clear program structures.
+-Object-oriented programming: Software was organized around objects and reusable components.
+-Agile development: Teams adopted iterative development, collaboration, and frequent feedback.
+-Modern software engineering: Cloud computing, artificial intelligence, automation, and DevOps have changed how software is developed and maintained.
 
 4. Importance of Software Engineering
 
@@ -38,7 +38,7 @@ The following commands demonstrate basic project version control:
 git status
 git add docs/introduction.md
 git commit -m "Add introduction page"
-git log --oneline
+git log --online
 ```
 
 6. Software Engineering Standards and Professional Societies
@@ -47,11 +47,15 @@ Professional organizations such as the IEEE Computer Society and the Association
 
 They support software engineers through professional standards, educational resources, research publications, and ethical guidelines.
 
+The IEEE Computer Society supports software engineering by developing professional standards, publishing research, organizing conferences, and providing educational resources. It also contributes to the Software Engineering Body of Knowledge (SWEBOK).
+
+The Association for Computing Machinery (ACM) promotes computing education, research, and professional development. It provides resources for computing professionals and contributes to ethical practices through its Code of Ethics and Professional Conduct.
+
 Important examples include:
 
--SWEBOK:** The Software Engineering Body of Knowledge provides a guide to the knowledge areas and practices of software engineering.
--ISO/IEC/IEEE 12207:** An international standard describing software life cycle processes, including software development, operation, maintenance, and improvement.
--Software Engineering Code of Ethics:** Guidelines that encourage software professionals to act responsibly and protect the public interest.
+-SWEBOK: The Software Engineering Body of Knowledge provides a guide to the knowledge areas and practices of software engineering.
+-ISO/IEC/IEEE 12207: An international standard describing software life cycle processes, including software development, operation, maintenance, and improvement.
+-Software Engineering Code of Ethics: Guidelines that encourage software professionals to act responsibly and protect the public interest.
 
 7. Conclusion
 
