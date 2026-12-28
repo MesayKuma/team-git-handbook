@@ -1,8 +1,8 @@
-\# Branching in Git
+# Branching in Git
 
 
 
-\## 1. Introduction
+## 1. Introduction
 
 
 
@@ -10,7 +10,7 @@ Branching in Git allows developers to work on different features or changes with
 
 
 
-\## 2. Creating a Branch
+## 2. Creating a Branch
 
 
 
@@ -38,7 +38,7 @@ git switch -c feature-name
 
 
 
-\## 3. Switching Between Branches
+## 3. Switching Between Branches
 
 
 
@@ -66,7 +66,7 @@ git switch main
 
 
 
-\## 4. Merging Branches
+## 4. Merging Branches
 
 
 
@@ -98,23 +98,23 @@ git merge feature-name
 
 
 
-\## 5. Benefits of Branching
+## 5. Benefits of Branching
 
 
 
-\- Allows team members to work independently.
+- Allows team members to work independently.
 
-\- Keeps unfinished work separate from the main project.
+- Keeps unfinished work separate from the main project.
 
-\- Makes collaboration easier.
+- Makes collaboration easier.
 
-\- Helps developers test new features safely.
+- Helps developers test new features safely.
 
-\- Supports organized software development.
+- Supports organized software development.
 
 
 
-\## 6. Conclusion
+## 6. Conclusion
 
 
 
@@ -122,11 +122,11 @@ Branching is an important Git feature that supports teamwork and organized devel
 
 
 
-\## 7. References
+## 7. References
 
 
 
-\- \[Git Branching Documentation](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+- [Git Branching Documentation](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 
-\- \[Git Documentation](https://git-scm.com/doc)
+- [Git Documentation](https://git-scm.com/doc)
 
