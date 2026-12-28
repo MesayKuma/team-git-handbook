@@ -130,3 +130,4 @@ Branching is an important Git feature that supports teamwork and organized devel
 
 - [Git Documentation](https://git-scm.com/doc)
 
+The `git merge` command combines changes from one branch into the current branch. For example, after completing work on a feature branch, switch to the main branch and run `git merge feature/branching` to integrate the changes. Git may merge automatically, or it may ask you to resolve conflicts if the same lines were changed in both branches.
