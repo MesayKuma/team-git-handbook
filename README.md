@@ -53,7 +53,7 @@ The team also completed a README merge-conflict exercise to practice resolving c
 
 **Version:** v1.0
 
-The first release of the Team Git Handbook is available in the repository's GitHub Releases and Tags.
+The first release of the Team Git Handbook is marked by the v1.0 Git tag.
 
 ## Repository
 
