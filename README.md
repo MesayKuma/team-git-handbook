@@ -5,3 +5,7 @@ Team handbook about the nature and role of professional societies and software e
 ## Team Members
 
 Team Members: Mesay Kuma (Maintainer)
+<<<<<<< HEAD
+Team Members: rozytm (Contributor)
+=======
+>>>>>>> origin/main
