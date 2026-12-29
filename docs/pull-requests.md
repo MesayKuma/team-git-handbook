@@ -120,3 +120,6 @@ Pull requests are an important part of collaborative software development. They 
 
 \- Git Documentation: https://git-scm.com/docs
 
+## 9. What Happens After a Pull Request Is Merged?
+
+After a pull request is approved and merged, its changes become part of the target branch, usually `main`. Team members should update their local main branch using `git pull origin main`. Once the work is safely merged, the feature branch can be deleted to keep the repository organized.
