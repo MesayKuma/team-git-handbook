@@ -34,6 +34,9 @@ A remote repository is a version of a project hosted on an online platform. It a
 
 \- `git clone URL`: Copies a remote repository to your computer.
 
+### Difference Between Git Fetch and Git Pull
+
+The `git fetch origin` command downloads updates from the remote repository without applying them to the current branch. The `git pull origin main` command downloads updates and integrates them into the current branch. Fetch allows developers to inspect changes before integrating them, while pull performs both steps.
 
 
 \## 4. Example of a Team Remote Workflow
