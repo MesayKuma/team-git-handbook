@@ -4,8 +4,8 @@ Team handbook about the nature and role of professional societies and software e
 
 ## Team Members
 
-Team Members: Mesay Kuma (Maintainer)
-Team Members: rozytm (Contributor)
-Team Members: mary21439 (Contributor)
-Team Members: kefageremew653 (Contributor)
-Team Members: kiru-java (Contributor)
+- Mesay Kuma (Maintainer)
+- rozytm (Contributor)
+- mary21439 (Contributor)
+- kefageremew653 (Contributor)
+- kiru-java (Contributor)
